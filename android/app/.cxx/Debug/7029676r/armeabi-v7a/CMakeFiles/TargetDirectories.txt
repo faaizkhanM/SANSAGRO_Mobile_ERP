@@ -1,0 +1,15 @@
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/CMakeFiles/appmodules.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/RNCNetInfoSpec_autolinked_build/CMakeFiles/react_codegen_RNCNetInfoSpec.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/RNCNetInfoSpec_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/RNCNetInfoSpec_autolinked_build/CMakeFiles/rebuild_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/rnreanimated_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/rnreanimated_autolinked_build/CMakeFiles/rebuild_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/rnworklets_autolinked_build/CMakeFiles/react_codegen_rnworklets.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/rnworklets_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/armeabi-v7a/rnworklets_autolinked_build/CMakeFiles/rebuild_cache.dir

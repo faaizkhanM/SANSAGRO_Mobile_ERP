@@ -1,0 +1,47 @@
+# NodeJS
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnp
+.pnp.js
+
+# React Native
+*.jsbundle
+*.bundle
+*.map
+
+# Android
+android/.gradle
+android/app/build
+android/build
+android/local.properties
+android/captures
+*.apk
+*.aab
+
+# iOS
+ios/Pods/
+ios/build/
+ios/Index/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcworkspace/xcshareddata/
+ios/DerivedData/
+*.mobileprovision
+*.cer
+
+# macOS
+.DS_Store
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.project
+.classpath
+
+# WatermelonDB & NativeWind caches
+.expo/
+.swc/
+.nativewind/

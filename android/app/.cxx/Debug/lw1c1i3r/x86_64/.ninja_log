@@ -1,0 +1,14 @@
+# ninja log v5
+4	27	0	C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/lw1c1i3r/x86_64/CMakeFiles/cmake.verify_globs	f4adc26c50c97042
+29	3505	8048874657991130	RNCNetInfoSpec_autolinked_build/CMakeFiles/react_codegen_RNCNetInfoSpec.dir/react/renderer/components/RNCNetInfoSpec/ShadowNodes.cpp.o	87f5875d24a46ef6
+42	2182	8048874644773407	RNCNetInfoSpec_autolinked_build/CMakeFiles/react_codegen_RNCNetInfoSpec.dir/react/renderer/components/RNCNetInfoSpec/EventEmitters.cpp.o	ddfcf37bba027610
+48	1938	8048874642304405	RNCNetInfoSpec_autolinked_build/CMakeFiles/react_codegen_RNCNetInfoSpec.dir/react/renderer/components/RNCNetInfoSpec/States.cpp.o	3368a6a2d68d1485
+22	2613	8048874649046102	RNCNetInfoSpec_autolinked_build/CMakeFiles/react_codegen_RNCNetInfoSpec.dir/RNCNetInfoSpec-generated.cpp.o	4ccf67b29adf3c2d
+0	3006	8048874652963866	CMakeFiles/appmodules.dir/OnLoad.cpp.o	19266fc3a891ab71
+6	2908	8048874652013298	CMakeFiles/appmodules.dir/C_/Users/Faaiz_Khan/Documents/SANSAGRO/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	d14b9ac53ab60280
+35	3014	8048874653083913	RNCNetInfoSpec_autolinked_build/CMakeFiles/react_codegen_RNCNetInfoSpec.dir/react/renderer/components/RNCNetInfoSpec/Props.cpp.o	ee8179a9287acbe4
+14	3557	8048874658506396	RNCNetInfoSpec_autolinked_build/CMakeFiles/react_codegen_RNCNetInfoSpec.dir/react/renderer/components/RNCNetInfoSpec/ComponentDescriptors.cpp.o	ad1b835342d59c0f
+3558	3669	8048874659623647	C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/build/intermediates/cxx/Debug/lw1c1i3r/obj/x86_64/libappmodules.so	c0a4902231d5fd0
+28	484	8048902306760174	build.ninja	7a65e3dc1f44d527
+2	21	0	C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/lw1c1i3r/x86_64/CMakeFiles/cmake.verify_globs	f4adc26c50c97042
+0	11	0	clean	b32d478bf62c439c

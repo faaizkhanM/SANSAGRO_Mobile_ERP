@@ -1,0 +1,52 @@
+{
+  "buildFiles": [
+    "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\android\\app\\src\\main\\jni\\CMakeLists.txt",
+    "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\node_modules\\@react-native-community\\netinfo\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
+    "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\node_modules\\react-native-reanimated\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
+    "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\node_modules\\react-native-safe-area-context\\android\\src\\main\\jni\\CMakeLists.txt",
+    "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\node_modules\\react-native-worklets\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\Faaiz Khan\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\android\\app\\.cxx\\Debug\\lw1c1i3r\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\Faaiz Khan\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\android\\app\\.cxx\\Debug\\lw1c1i3r\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "react_codegen_rnreanimated::@8afabad14bfffa3f8b9a": {
+      "artifactName": "react_codegen_rnreanimated",
+      "abi": "arm64-v8a",
+      "runtimeFiles": []
+    },
+    "react_codegen_safeareacontext::@7984cd80db47aa7b952a": {
+      "artifactName": "react_codegen_safeareacontext",
+      "abi": "arm64-v8a",
+      "output": "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\android\\app\\build\\intermediates\\cxx\\Debug\\lw1c1i3r\\obj\\arm64-v8a\\libreact_codegen_safeareacontext.so",
+      "runtimeFiles": []
+    },
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "artifactName": "appmodules",
+      "abi": "arm64-v8a",
+      "output": "C:\\Users\\Faaiz Khan\\Documents\\SANSAGRO\\android\\app\\build\\intermediates\\cxx\\Debug\\lw1c1i3r\\obj\\arm64-v8a\\libappmodules.so",
+      "runtimeFiles": []
+    },
+    "react_codegen_RNCNetInfoSpec::@c36c96bfd5b5770618a5": {
+      "artifactName": "react_codegen_RNCNetInfoSpec",
+      "abi": "arm64-v8a",
+      "runtimeFiles": []
+    },
+    "react_codegen_rnworklets::@68f58d84d4754f193387": {
+      "artifactName": "react_codegen_rnworklets",
+      "abi": "arm64-v8a",
+      "runtimeFiles": []
+    }
+  }
+}

@@ -1,0 +1,2 @@
+C:\Users\Faaiz Khan\Documents\SANSAGRO\android\app\src\main\jni\CMakeLists.txt
+C:\Users\Faaiz Khan\Documents\SANSAGRO\node_modules\@react-native-community\netinfo\android\build\generated\source\codegen\jni\CMakeLists.txt
