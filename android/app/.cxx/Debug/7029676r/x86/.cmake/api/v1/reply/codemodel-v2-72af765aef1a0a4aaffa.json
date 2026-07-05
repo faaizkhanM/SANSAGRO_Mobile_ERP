@@ -114,7 +114,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "appmodules::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-appmodules-Debug-d39dde933c326761b42d.json",
+					"jsonFile" : "target-appmodules-Debug-a1dcf811798edefe25f1.json",
 					"name" : "appmodules",
 					"projectIndex" : 0
 				},
@@ -142,7 +142,7 @@
 				{
 					"directoryIndex" : 3,
 					"id" : "react_codegen_safeareacontext::@7984cd80db47aa7b952a",
-					"jsonFile" : "target-react_codegen_safeareacontext-Debug-bcbf0cf3c4a1b0395621.json",
+					"jsonFile" : "target-react_codegen_safeareacontext-Debug-957d71722e9dee8ef1ae.json",
 					"name" : "react_codegen_safeareacontext",
 					"projectIndex" : 0
 				}
@@ -152,7 +152,7 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/arm64-v8a",
+		"build" : "C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/.cxx/Debug/7029676r/x86",
 		"source" : "C:/Users/Faaiz Khan/Documents/SANSAGRO/android/app/src/main/jni"
 	},
 	"version" : 

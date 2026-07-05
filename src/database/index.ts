@@ -1,5 +1,5 @@
 import { Database } from '@nozbe/watermelondb';
-import SQLiteAdapter from '@nozbe/watermelondb/adapters/sqlite';
+import LokiJSAdapter from '@nozbe/watermelondb/adapters/lokijs';
 
 import { schema } from './schema';
 import User from './models/User';
@@ -11,10 +11,10 @@ import Task from './models/Task';
 import Checklist from './models/Checklist';
 import AuditSheet from './models/AuditSheet';
 
-const adapter = new SQLiteAdapter({
+const adapter = new LokiJSAdapter({
   schema,
-  // Temporarily disabled to prevent Android JSI hangs on React Native 0.86
-  jsi: false, 
+  useWebWorker: false,
+  useIncrementalIndexedDB: true,
   onSetUpError: error => {
     // Handle database setup error, typically means falling back to a clean state or alerting the user
     console.error('WatermelonDB Setup Error', error);
